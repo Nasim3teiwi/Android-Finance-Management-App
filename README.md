@@ -88,13 +88,3 @@ The app uses a local SQLite database (`FinanceApp.db`) with four tables:
 
 See [DATABASE_REFERENCE.md](DATABASE_REFERENCE.md) for full API documentation.
 
-## Authors
-
-| Student ID | Role |
-|------------|------|
-| 1210654 | Developer |
-| 1210442 | Developer |
-
-## License
-
-This project was developed as a university course project. All rights reserved by the authors.
