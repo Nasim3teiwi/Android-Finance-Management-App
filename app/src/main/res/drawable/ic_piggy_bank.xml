@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Piggy Bank Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,55 C75,70 60,80 45,80 C30,80 15,70 15,55 C15,40 25,30 45,30 C65,30 75,40 75,55 Z"/>
+
+    <!-- Piggy Ear Left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32 C25,28 28,22 34,24 C40,26 38,34 34,35 Z"/>
+
+    <!-- Piggy Ear Right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,28 C58,22 65,22 65,28 C65,34 58,35 55,32 Z"/>
+
+    <!-- Piggy Snout -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,52 C82,52 85,58 82,62 C79,66 72,66 70,60 C68,54 72,52 75,52 Z"/>
+
+    <!-- Snout Nostrils -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M76,56 A1.5,1.5 0 1,1 76,57 A1.5,1.5 0 1,1 76,56 Z"/>
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M80,56 A1.5,1.5 0 1,1 80,57 A1.5,1.5 0 1,1 80,56 Z"/>
+
+    <!-- Eye -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M60,45 A2,2 0 1,1 60,46 A2,2 0 1,1 60,45 Z"/>
+
+    <!-- Coin Slot on top -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M40,28 L50,28 A2,2 0 0,1 52,30 L52,32 A2,2 0 0,1 50,34 L40,34 A2,2 0 0,1 38,32 L38,30 A2,2 0 0,1 40,28 Z"/>
+
+    <!-- Tail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M15,55 Q8,50 10,58 Q12,65 8,62"/>
+
+    <!-- Front Legs -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,75 L30,88 L38,88 L38,75 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,75 L52,88 L60,88 L60,75 Z"/>
+
+</vector>
+

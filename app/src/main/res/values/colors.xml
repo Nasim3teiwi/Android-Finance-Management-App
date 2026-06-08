@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#F97316</color>
+    <color name="primary_dark">#EA580C</color>
+    <color name="primary_light">#FDBA74</color>
+
+    <color name="accent">#F97316</color>
+    <color name="accent_dark">#9A3412</color>
+    <color name="accent_medium">#C2410C</color>
+    <color name="accent_light">#FED7AA</color>
+
+    <color name="background_light">#FFF7ED</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="disabled_bg">#F3F4F6</color>
+
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_orange">#FFFFFF</color>
+
+    <color name="success">#22C55E</color>
+    <color name="success_background">#DCFCE7</color>
+    <color name="income_green">#22C55E</color>
+    <color name="income_green_light">#DCFCE7</color>
+
+    <color name="warning">#F59E0B</color>
+    <color name="warning_background">#FEF3C7</color>
+
+    <color name="error">#DC2626</color>
+    <color name="error_background">#FEE2E2</color>
+    <color name="expense_red">#DC2626</color>
+    <color name="expense_red_light">#FEE2E2</color>
+
+    <color name="info">#0284C7</color>
+    <color name="info_background">#E0F2FE</color>
+
+    <color name="budget_safe">#F97316</color>
+    <color name="budget_moderate">#F97316</color>
+    <color name="budget_warning">#F59E0B</color>
+    <color name="budget_danger">#DC2626</color>
+
+    <color name="chart_expenses">#9A3412</color>
+    <color name="chart_income">#22C55E</color>
+    <color name="chart_savings">#F97316</color>
+    <color name="chart_budget_limit">#DC2626</color>
+    <color name="chart_neutral">#FDBA74</color>
+
+    <color name="button_primary_bg">#F97316</color>
+    <color name="button_primary_text">#FFFFFF</color>
+    <color name="button_primary_hover">#EA580C</color>
+    <color name="button_primary_disabled">#FDBA74</color>
+    <color name="button_secondary_border">#F97316</color>
+    <color name="button_secondary_text">#F97316</color>
+
+    <color name="alert_background">#FEE2E2</color>
+    <color name="alert_text">#DC2626</color>
+
+    <color name="background_dark">#0F172A</color>
+    <color name="card_dark">#1E293B</color>
+    <color name="primary_dark_mode">#FB923C</color>
+    <color name="text_primary_dark">#F8FAFC</color>
+    <color name="text_secondary_dark">#CBD5E1</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_stroke">#E5E7EB</color>
+    <color name="input_stroke_focused">#F97316</color>
+</resources>
